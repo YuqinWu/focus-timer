@@ -103,8 +103,8 @@ def run_phase(label, color, minutes):
         if skip_flag:
             skip_flag = False
             break
+        print_status(label, color, elapsed, total, total - elapsed)
         if not paused:
-            print_status(label, color, elapsed, total, total - elapsed)
             elapsed += tick
         time.sleep(tick)
 
